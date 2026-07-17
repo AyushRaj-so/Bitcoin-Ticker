@@ -1,18 +1,16 @@
 #include <WiFi.h>
 #include <HTTPClient.h>
 #include <ArduinoJson.h>
-#include <Wire.h>
+#include <Wire.h> 
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
 
 // --- WiFi credentials (change these) ---
 const char* ssid     = "YourWiFiName";
-const char* password = "YourWiFiPassword";
-
-// --- Bitcoin price API ---
+const char* password = "YourWiFiPassword"
 const char* apiUrl = "https://api.coindesk.com/v1/bpi/currentprice/BTC.json";
 
-// --- OLED display setup (SSD1306 128x64 I2C) ---
+
 #define SCREEN_WIDTH 128
 #define SCREEN_HEIGHT 64
 Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, -1);
